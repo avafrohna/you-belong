@@ -127,10 +127,13 @@ main:focus {
 .local-highlights-track a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
 .local-highlights-dot { color: var(--gold); font-size: 12px; }
 .local-highlights a:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }
-.local-highlights:hover .local-highlights-track { animation-play-state: paused; }
-.local-highlights-window:focus-within .local-highlights-track { animation: none; transform: none; }
-.local-highlights-window:focus-within { overflow-x: auto; }
-.local-highlights-window:focus-within .local-highlights-copy { display: none; }
+/* Avoid sticky hover and touch focus pausing the ticker on phones. */
+@media (hover: hover) and (pointer: fine) {
+  .local-highlights:hover .local-highlights-track { animation-play-state: paused; }
+}
+.local-highlights-window:has(a:focus-visible) .local-highlights-track { animation: none; transform: none; }
+.local-highlights-window:has(a:focus-visible) { overflow-x: auto; }
+.local-highlights-window:has(a:focus-visible) .local-highlights-copy { display: none; }
 @keyframes local-highlights-scroll { to { transform: translateX(-50%); } }
 @media (max-width: 600px) {
   .local-highlights-track ul { padding-left: 20px; gap: 20px; }

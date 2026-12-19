@@ -25,7 +25,9 @@ export function LocalHighlights() {
                   <a href={item.url} target="_blank" rel="noreferrer" tabIndex={duplicate ? -1 : undefined} aria-label={`${item.name} — ${item.schedule}. Opens in a new tab.`}>
                     <strong>{item.name}</strong><span>{item.schedule}</span><ArrowUpRight size={13} aria-hidden="true" />
                   </a>
-                  <span className="local-highlights-dot" aria-hidden="true">✳</span>
+                  <svg className="local-highlights-dot" width="6" height="6" viewBox="0 0 6 6" aria-hidden="true" focusable="false">
+                    <circle cx="3" cy="3" r="3" fill="currentColor" />
+                  </svg>
                 </li>
               ))}
             </ul>
