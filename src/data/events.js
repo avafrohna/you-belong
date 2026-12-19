@@ -337,5 +337,801 @@ export const events = [
     "status": "published",
     "sourceType": "website",
     "verifiedAt": "2026-09-30"
+  },
+  {
+    "id": "ob-santas-experience-2026-12-19",
+    "title": "Santa’s Experience in Ocean Beach",
+    "organizationIds": [
+      "ocean-beach-mainstreet-association"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://oceanbeachsandiego.com/attractions/annual-events/shop-small-shop-local-ocean-beach",
+    "location": "Newport Avenue at Abbott Street, Ocean Beach",
+    "description": "A neighborhood holiday visit with Santa and his elves by the Ocean Beach holiday tree.",
+    "allDay": false,
+    "start": "2026-12-19T11:00:00-08:00",
+    "end": "2026-12-19T14:00:00-08:00",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-christmas-baking-2026-12-19",
+    "title": "Christmas Baking",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/christmas-baking-december-14?variant=51011755442497",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2026-12-19T13:00:00-08:00",
+    "end": "2026-12-19T16:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-candle-making-2026-12-19",
+    "title": "Candle Making",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/decorative-focaccia?variant=68385525432641",
+    "location": "Kitchens for Good SHOP, 980 Hornblend St, Pacific Beach",
+    "cost": "Free",
+    "description": "A workshop at the Kitchens for Good shop.",
+    "allDay": false,
+    "start": "2026-12-19T14:00:00-08:00",
+    "end": "2026-12-19T15:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "little-italy-female-maker-market-2026-12-20",
+    "title": "The Female Maker Market",
+    "organizationIds": [
+      "little-italy-association"
+    ],
+    "sectionIds": [
+      "united-neighborhoods",
+      "businesses-give-back"
+    ],
+    "sourceUrl": "https://www.littleitalysd.com/events/the-female-maker-market",
+    "location": "Piazza della Famiglia, Little Italy",
+    "cost": "Free",
+    "description": "A market featuring local makers and women-owned businesses.",
+    "allDay": false,
+    "start": "2026-12-20T10:00:00-08:00",
+    "end": "2026-12-20T16:00:00-08:00",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "worldbeat-kwanzaa-5k-2026",
+    "title": "Kwanzaa 5K: A Celebration of Unity",
+    "organizationIds": [
+      "worldbeat-cultural-center"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.worldbeatcenter.org/event/kwanzaa-5k-a-celebration-of-unity/",
+    "location": "WorldBeat Cultural Center, 2100 Park Blvd, Balboa Park",
+    "cost": "Free",
+    "description": "A community run or walk hosted by Fit, Black, and Educated with community partners.",
+    "allDay": false,
+    "start": "2026-12-26T07:30:00-08:00",
+    "end": "2026-12-26T09:30:00-08:00",
+    "listingNote": "Meet at 7:30 am; the run or walk starts at 8 am.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "worldbeat-kwanzaa-camp-2026",
+    "title": "Kids’ Kwanzaa Camp",
+    "organizationIds": [
+      "worldbeat-cultural-center"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.worldbeatcenter.org/event/kwanzaa-camp-2/",
+    "location": "WorldBeat Cultural Center, 2100 Park Blvd, Balboa Park",
+    "description": "Children learn about Kwanzaa principles with the Afrikan Restoration Project.",
+    "allDay": false,
+    "start": "2026-12-26T13:00:00-08:00",
+    "end": "2026-12-26T16:30:00-08:00",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-pasta-making-2026-12-26",
+    "title": "Pasta Making",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/new-pasta-making-may-31?variant=52161762754881",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2026-12-26T13:00:00-08:00",
+    "end": "2026-12-26T15:30:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "worldbeat-kwanzaa-2026-12-26",
+    "title": "WorldBeat Kwanzaa: Umoja (Unity)",
+    "organizationIds": [
+      "worldbeat-cultural-center"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration/",
+    "location": "WorldBeat Cultural Center, 2100 Park Blvd, Balboa Park",
+    "cost": "Free",
+    "description": "A family-friendly Kwanzaa evening with ceremonial candle lighting, music, and a community meal.",
+    "allDay": false,
+    "start": "2026-12-26T18:30:00-08:00",
+    "end": "2026-12-26T21:30:00-08:00",
+    "listingNote": "Advance RSVP encouraged.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-dumpling-workshop-2026-12-27",
+    "title": "Dumpling Workshop",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/dumpling-workshop?variant=52161651638593",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2026-12-27T13:00:00-08:00",
+    "end": "2026-12-27T15:30:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "worldbeat-kwanzaa-2026-12-27",
+    "title": "WorldBeat Kwanzaa: Kujichagulia (Self-Determination)",
+    "organizationIds": [
+      "worldbeat-cultural-center"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration-december-27th-kujichagulia/",
+    "location": "WorldBeat Cultural Center, 2100 Park Blvd, Balboa Park",
+    "cost": "Free",
+    "description": "A family-friendly Kwanzaa evening with ceremonial candle lighting, music, and a community meal.",
+    "allDay": false,
+    "start": "2026-12-27T18:00:00-08:00",
+    "end": "2026-12-27T21:00:00-08:00",
+    "listingNote": "Advance RSVP encouraged.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "macsd-young-creators-winter-2026-12-28",
+    "title": "Young Creators Winter Break Media Camp",
+    "organizationIds": [
+      "media-arts-center-san-diego"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://mediaartscenter.jumbula.com/FallWinter/YoungCreatorsMediaCampsFallWinter202627",
+    "location": "UC San Diego Park & Market, 1100 Market St, Downtown",
+    "cost": "$225",
+    "description": "A hands-on media camp with creative projects for children.",
+    "allDay": false,
+    "dateOnly": true,
+    "start": "2026-12-28",
+    "end": "2026-12-31",
+    "scheduleNote": "8:30 am–3 pm daily",
+    "listingNote": "Ages 6–12. Check the registration page for available age groups.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "worldbeat-kwanzaa-2026-12-28",
+    "title": "WorldBeat Kwanzaa: Ujima (Collective Work & Responsibility)",
+    "organizationIds": [
+      "worldbeat-cultural-center"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.worldbeatcenter.org/event/46th-annual-kwanzaa-celebration-december-28th-ujima-2/",
+    "location": "WorldBeat Cultural Center, 2100 Park Blvd, Balboa Park",
+    "cost": "Free",
+    "description": "A family-friendly Kwanzaa evening with ceremonial candle lighting, music, and a community meal.",
+    "allDay": false,
+    "start": "2026-12-28T18:00:00-08:00",
+    "end": "2026-12-28T21:00:00-08:00",
+    "listingNote": "Advance RSVP encouraged.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-candle-making-2026-12-30",
+    "title": "Candle Making",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/decorative-focaccia?variant=67958447636801",
+    "location": "Kitchens for Good SHOP, 980 Hornblend St, Pacific Beach",
+    "cost": "Free",
+    "description": "A workshop at the Kitchens for Good shop.",
+    "allDay": false,
+    "start": "2026-12-30T14:00:00-08:00",
+    "end": "2026-12-30T15:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "worldbeat-kwanzaa-2026-12-30",
+    "title": "WorldBeat Kwanzaa: Nia (Purpose)",
+    "organizationIds": [
+      "worldbeat-cultural-center"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.worldbeatcenter.org/event/kwanzaa-celebration-nia-purpose-2/",
+    "location": "WorldBeat Cultural Center, 2100 Park Blvd, Balboa Park",
+    "cost": "Free",
+    "description": "The evening includes a special screening of The Black Candle.",
+    "allDay": false,
+    "start": "2026-12-30T18:00:00-08:00",
+    "end": "2026-12-30T21:00:00-08:00",
+    "listingNote": "Advance RSVP encouraged.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-thai-curry-dinner-2027-01-02",
+    "title": "Thai Curry Dinner",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/date-night-chinese-dinner-august-19-copy?variant=67838018781505",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-02T13:00:00-08:00",
+    "end": "2027-01-02T15:30:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-macaron-workshop-2027-01-03",
+    "title": "Macaron Workshop",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/macaron-workshop?variant=52048407003457",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-03T13:00:00-08:00",
+    "end": "2027-01-03T16:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "macsd-young-creators-winter-2027-01-04",
+    "title": "Young Creators Winter Break Media Camp",
+    "organizationIds": [
+      "media-arts-center-san-diego"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://mediaartscenter.jumbula.com/FallWinter/YoungCreatorsMediaCampsFallWinter202627",
+    "location": "UC San Diego Park & Market, 1100 Market St, Downtown",
+    "cost": "$350",
+    "description": "A second session of Media Arts Center San Diego’s winter media camp.",
+    "allDay": false,
+    "dateOnly": true,
+    "start": "2027-01-04",
+    "end": "2027-01-09",
+    "scheduleNote": "8:30 am–3 pm daily",
+    "listingNote": "Ages 6–12. Check the registration page for available age groups.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-pizza-class-2027-01-06",
+    "title": "Pizza Class",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/copy-of-daytime-date-night-vietnamese-dinner-1?variant=52048442556737",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-06T17:30:00-08:00",
+    "end": "2027-01-06T20:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-gnocchi-making-2027-01-09",
+    "title": "Gnocchi Making",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/pasta-making-class-october-18-copy?variant=67838026613057",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-09T13:00:00-08:00",
+    "end": "2027-01-09T15:30:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-madeleines-workshop-2027-01-10",
+    "title": "Madeleines Workshop",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/cookie-workshop-july-12-copy?variant=52048486465857",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-10T13:00:00-08:00",
+    "end": "2027-01-10T15:30:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "macsd-filmout-the-riverbank-2027",
+    "title": "FilmOut San Diego presents The Riverbank",
+    "organizationIds": [
+      "media-arts-center-san-diego"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://digitalgym.org/movies/film-out-san-diego-presents-the-riverbank/",
+    "location": "Digital Gym Cinema, 1100 Market St, Downtown",
+    "cost": "$13 general; discounted tickets available",
+    "description": "A special FilmOut San Diego presentation centered on LGBTQ storytelling.",
+    "allDay": false,
+    "start": "2027-01-13T19:00:00-08:00",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18",
+    "editorialRelevance": "Owner-approved special FilmOut community screening with LGBTQ storytelling."
+  },
+  {
+    "id": "kfg-dumpling-workshop-2027-01-16",
+    "title": "Dumpling Workshop",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/dumpling-workshop?variant=68518563479873",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-16T13:00:00-08:00",
+    "end": "2027-01-16T15:30:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-lemon-meringue-tarts-2027-01-17",
+    "title": "Lemon Meringue Tarts",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/fruit-tarts-august-23-copy?variant=52161774158145",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-17T13:00:00-08:00",
+    "end": "2027-01-17T16:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "alliance-all-peoples-celebration-2027",
+    "title": "39th Annual All Peoples Celebration",
+    "organizationIds": [
+      "alliance-san-diego"
+    ],
+    "sectionIds": [
+      "rights-action",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.alliancesd.org/event/39th-annual-all-peoples-celebration/",
+    "location": "Balboa Park Activity Center, 2145 Park Blvd",
+    "cost": "Ticketed",
+    "description": "Alliance San Diego’s MLK Day gathering honors Dr. Martin Luther King Jr. through community, music and speakers.",
+    "allDay": false,
+    "start": "2027-01-18T09:00:00-08:00",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-cookie-workshop-2027-01-20",
+    "title": "Cookie Workshop",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/cookie-palooza?variant=50707416744257",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-20T17:30:00-08:00",
+    "end": "2027-01-20T20:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "pcrf-move-for-palestine-2027",
+    "title": "Move 4 Palestine 5K",
+    "organizationIds": [
+      "pcrf-san-diego"
+    ],
+    "sectionIds": [
+      "global-impact"
+    ],
+    "sourceUrl": "https://www.pcrf.net/event/2027-pcrf-san-diego-move-4-palestine.html",
+    "location": "200 Marina Park Way, San Diego",
+    "cost": "$35 general admission",
+    "description": "A 5K hosted by PCRF San Diego supporting the organization’s work for children.",
+    "allDay": false,
+    "start": "2027-01-23T07:00:00-08:00",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "sdwac-echr-conversation-2027",
+    "title": "Inside the European Court of Human Rights",
+    "organizationIds": [
+      "san-diego-world-affairs-council"
+    ],
+    "sectionIds": [
+      "global-impact"
+    ],
+    "sourceUrl": "https://sdwac.org/event-6867560",
+    "location": "Online via Zoom",
+    "cost": "Free",
+    "description": "Judge Mykola Gnatovsky discusses the European Court of Human Rights.",
+    "allDay": false,
+    "start": "2027-01-23T10:00:00-08:00",
+    "end": "2027-01-23T12:00:00-08:00",
+    "listingNote": "Advance registration required.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-vietnamese-dinner-2027-01-23",
+    "title": "Vietnamese Dinner",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/thanksgiving-baking?variant=52161705541953",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-23T13:00:00-08:00",
+    "end": "2027-01-23T15:30:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-bread-101-2027-01-24",
+    "title": "Bread 101",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/bread-101-february-1?variant=51416803410241",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-24T13:00:00-08:00",
+    "end": "2027-01-24T16:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-cinnamon-rolls-2027-01-30",
+    "title": "Cinnamon Rolls",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/cinnamon-rolls-class-december-13?variant=68518591693121",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-30T13:00:00-08:00",
+    "end": "2027-01-30T16:00:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "kfg-puff-pastry-class-2027-01-31",
+    "title": "Puff Pastry Class",
+    "organizationIds": [
+      "kitchens-for-good"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://shop.kitchensforgood.org/products/build-a-cake?variant=67838014357825",
+    "location": "Door of Hope Kitchen, 2799 Health Center Dr, Serra Mesa",
+    "cost": "$75",
+    "description": "A hands-on cooking class from Kitchens for Good, a local nonprofit social enterprise.",
+    "allDay": false,
+    "start": "2027-01-31T13:00:00-08:00",
+    "end": "2027-01-31T15:30:00-08:00",
+    "listingNote": "Check the organizer’s page for space before planning your visit.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "aaba-breakfast-2027",
+    "title": "Adams Avenue Business Association Annual Breakfast",
+    "organizationIds": [
+      "adams-avenue-business-association"
+    ],
+    "sectionIds": [
+      "businesses-give-back",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.adamsavenuebusiness.com/2026/12/aabas-2027-annual-breakfast-meeting/",
+    "location": "MAKE Café, 4712 Felton St",
+    "cost": "$20 general public; $10 members",
+    "description": "A neighborhood business gathering and annual meeting open to members and the public.",
+    "allDay": false,
+    "start": "2027-02-02T08:00:00-08:00",
+    "end": "2027-02-02T09:30:00-08:00",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "worldbeat-black-comix-day-2027",
+    "title": "Black Comix Day",
+    "organizationIds": [
+      "worldbeat-cultural-center"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.worldbeatcenter.org/event/black-comix-day-2027/2027-02-07/",
+    "location": "WorldBeat Cultural Center, 2100 Park Blvd, Balboa Park",
+    "cost": "Free",
+    "description": "A two-day celebration of Black creators in comics, animation and film.",
+    "allDay": false,
+    "dateOnly": true,
+    "start": "2027-02-06",
+    "end": "2027-02-08",
+    "scheduleNote": "10 am–6 pm both days",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "hpr-chinese-new-year-fair-2027",
+    "title": "Balboa Park Chinese New Year Fair (city-listed)",
+    "organizationIds": [
+      "house-of-pacific-relations"
+    ],
+    "sectionIds": [
+      "united-neighborhoods",
+      "global-impact"
+    ],
+    "sourceUrl": "https://www.sandiego.gov/sites/default/files/2026-09/bp-6-month-calendar-september-2026-february-2027.pdf#page=5",
+    "location": "International Cottages, Balboa Park",
+    "description": "A House of China cultural fair listed on the City of San Diego’s park calendar.",
+    "allDay": false,
+    "dateOnly": true,
+    "start": "2027-02-06",
+    "end": "2027-02-08",
+    "scheduleNote": "11 am–5 pm both days (city schedule)",
+    "listingNote": "Organizer confirmation is pending. Check before making plans.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18",
+    "cityCalendarSource": true
+  },
+  {
+    "id": "macsd-encanto-filmmaking-2027",
+    "title": "Filmmaking Workforce Readiness: Encanto cohort starts",
+    "organizationIds": [
+      "media-arts-center-san-diego"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://mediaartscenter.org/filmmaking-workforce-readiness/",
+    "location": "Elementary Institute of Science, 608 51st St, Encanto",
+    "cost": "$300 completion stipend",
+    "description": "A six-week documentary filmmaking program from Media Arts Center San Diego and Access, running through March 17.",
+    "allDay": false,
+    "start": "2027-02-08T15:00:00-08:00",
+    "end": "2027-02-08T18:00:00-08:00",
+    "listingNote": "Apply first. For Encanto residents ages 18–24. Orientation Feb 3; classes meet Mon/Wed 3–6 pm.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "vaya-tet-festival-2027",
+    "title": "San Diego Tết Festival",
+    "organizationIds": [
+      "vietnamese-american-youth-alliance"
+    ],
+    "sectionIds": [
+      "united-neighborhoods",
+      "global-impact"
+    ],
+    "sourceUrl": "https://www.sdtet.com/visitor",
+    "location": "Preble Field, NTC Park, 2640 Cushing Rd, Liberty Station",
+    "cost": "Free admission",
+    "description": "A Vietnamese Lunar New Year celebration organized by Vietnamese American Youth Alliance.",
+    "allDay": false,
+    "dateOnly": true,
+    "start": "2027-02-12",
+    "end": "2027-02-15",
+    "scheduleNote": "Fri 5–10 pm; Sat 11 am–10 pm; Sun 11 am–6 pm",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "sdwac-academic-worldquest-2027",
+    "title": "Academic WorldQuest: San Diego competition",
+    "organizationIds": [
+      "san-diego-world-affairs-council"
+    ],
+    "sectionIds": [
+      "global-impact",
+      "united-neighborhoods"
+    ],
+    "sourceUrl": "https://www.sdwac.org/Academic-WorldQuest",
+    "location": "La Jolla Country Day School, La Jolla",
+    "description": "A regional competition testing students’ knowledge of international affairs.",
+    "allDay": false,
+    "start": "2027-02-27T09:00:00-08:00",
+    "end": "2027-02-27T12:00:00-08:00",
+    "listingNote": "For high-school teams. Public spectator access has not been confirmed.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
   }
 ];

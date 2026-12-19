@@ -320,6 +320,76 @@ export const communityOrganizations = [
     "organizationType": "Local organization affiliated with a national council network",
     "profileSourceUrl": "https://www.sdwac.org/",
     "reviewedAt": "2026-09-25"
+  },
+  {
+    "id": "ocean-beach-mainstreet-association",
+    "name": "Ocean Beach MainStreet Association",
+    "neighborhood": "Ocean Beach",
+    "description": "Ocean Beach’s business improvement organization supports neighborhood businesses and puts on local community events.",
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "website": "https://oceanbeachsandiego.com/",
+    "organizationType": "Neighborhood business association",
+    "profileSourceUrl": "https://oceanbeachsandiego.com/",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "little-italy-association",
+    "name": "Little Italy Association",
+    "neighborhood": "Little Italy",
+    "description": "The Little Italy Association supports the neighborhood’s public spaces, local businesses, community markets and cultural events.",
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "website": "https://www.littleitalysd.com/",
+    "organizationType": "Neighborhood association",
+    "profileSourceUrl": "https://www.littleitalysd.com/",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "worldbeat-cultural-center",
+    "name": "WorldBeat Cultural Center",
+    "neighborhood": "Balboa Park",
+    "description": "WorldBeat Cultural Center presents music, arts and cultural programs that celebrate African and Indigenous cultures and San Diego’s diverse communities.",
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "website": "https://www.worldbeatcenter.org/",
+    "organizationType": "Local cultural center",
+    "profileSourceUrl": "https://www.worldbeatcenter.org/",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "adams-avenue-business-association",
+    "name": "Adams Avenue Business Association",
+    "neighborhood": "Adams Avenue",
+    "description": "The Adams Avenue Business Association supports the neighborhood’s businesses and organizes public events along the corridor.",
+    "sectionIds": [
+      "businesses-give-back"
+    ],
+    "primarySectionId": "businesses-give-back",
+    "website": "https://www.adamsavenuebusiness.com/",
+    "organizationType": "Neighborhood business association",
+    "profileSourceUrl": "https://www.adamsavenuebusiness.com/",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "vietnamese-american-youth-alliance",
+    "name": "Vietnamese American Youth Alliance",
+    "neighborhood": "San Diego",
+    "description": "Vietnamese American Youth Alliance organizes San Diego’s Tết Festival, a community celebration of Vietnamese culture and Lunar New Year.",
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "website": "https://www.sdtet.com/about.php",
+    "organizationType": "Youth-led cultural event organizer",
+    "profileSourceUrl": "https://www.sdtet.com/about.php",
+    "reviewedAt": "2026-12-18"
   }
 ];
 

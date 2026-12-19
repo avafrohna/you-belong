@@ -46,6 +46,12 @@ test('calendar and list event links are external; former event URLs render the 4
     const dateOnlyHtml = renderToStaticMarkup(React.createElement(EventList, { items: [{ ...minimal, start: "2026-10-04", dateOnly: true }], Link }));
     assert.ok(dateOnlyHtml.includes("Time to be announced"));
     assert.ok(!dateOnlyHtml.includes("All day"));
+    const festival = events.find((event) => event.id === "vaya-tet-festival-2027");
+    const pending = events.find((event) => event.id === "hpr-chinese-new-year-fair-2027");
+    const winterHtml = renderToStaticMarkup(React.createElement(EventList, { items: [festival, pending], Link }));
+    assert.ok(winterHtml.includes("Fri 5–10 pm; Sat 11 am–10 pm; Sun 11 am–6 pm"));
+    assert.ok(winterHtml.includes("Organizer confirmation is pending."));
+    assert.ok(winterHtml.includes("City of San Diego’s calendar"));
     const oldPage = renderToStaticMarkup(React.createElement(App, { initialPath: '/events/wac-france-2026/' }));
     assert.ok(oldPage.includes('A little off the path'));
   } finally {

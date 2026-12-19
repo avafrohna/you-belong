@@ -81,6 +81,7 @@ export function EventList({ items, Link }) {
                 <a href={event.sourceUrl} target="_blank" rel="noopener noreferrer">{event.title}</a>
               </h3>
               {event.description && <p>{event.description}</p>}
+              {event.listingNote && <p className="event-listing-note">{event.listingNote}</p>}
               <p className="event-hosts">
                 {event.organizationIds.map((id, index) => {
                   const org = organizations.find(
@@ -106,14 +107,14 @@ export function EventList({ items, Link }) {
                   {[event.location, event.cost].filter(Boolean).join(" · ")}
                 </span>
               </p>}
-              <p className="event-source-note">Checked {event.verifiedAt}. Open the organizer’s website for details and registration.</p>
+              <p className="event-source-note">Checked {event.verifiedAt}. {event.cityCalendarSource ? "Source: City of San Diego park calendar." : "Open the organizer’s website for details and registration."}</p>
             </div>
             <a
               className="event-open"
               href={event.sourceUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`View ${event.title} on the organizer’s website (opens in a new tab)`}
+              aria-label={`View ${event.title} on ${event.cityCalendarSource ? "the City of San Diego’s calendar" : "the organizer’s website"} (opens in a new tab)`}
             >
               <ArrowUpRight size={22} aria-hidden="true" />
             </a>
@@ -475,7 +476,7 @@ export function CalendarPage({ Link, initialParams = "" }) {
             </table>
             <p className="calendar-help">
               Select a date to see its events below. Select it again to see the
-              full month. Event links open the organizer’s website in a new tab.
+              full month. Event links open the listing source in a new tab.
             </p>
             <div className="event-list-heading">
               <div>

@@ -136,7 +136,8 @@ export function upcomingEvents(records, organizationId, now = new Date()) {
   );
 }
 export function eventTime(event) {
-  if (!event.start || event.dateOnly) return "Time to be announced";
+  if (!event.start) return "Time to be announced";
+  if (event.dateOnly) return event.scheduleNote || "Time to be announced";
   if (event.allDay) return "All day";
   const format = (value) =>
     new Intl.DateTimeFormat("en-US", {
