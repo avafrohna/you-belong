@@ -293,9 +293,21 @@ function HomePage() {
       <section className="hero section-shell" aria-labelledby="home-title">
         <div className="hero-copy">
           <div className="eyebrow">
-            <span className="little-sun" aria-hidden="true">
-              ✳
-            </span>{" "}
+            <svg
+              className="little-sun"
+              width="1em"
+              height="1em"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <circle cx="12" cy="12" r="3.1" />
+              <path d="M12 2.5v2.8m0 13.4v2.8M2.5 12h2.8m13.4 0h2.8M5.3 5.3l2 2m9.4 9.4 2 2m0-13.4-2 2m-9.4 9.4-2 2" />
+            </svg>{" "}
             Where community meets conscience.
           </div>
           <h1 id="home-title">
