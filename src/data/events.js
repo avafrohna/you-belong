@@ -1133,5 +1133,112 @@ export const events = [
     "status": "published",
     "sourceType": "website",
     "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "old-town-las-posadas-2026",
+    "title": "Las Posadas in Old Town",
+    "organizationIds": [
+      "old-town-san-diego-state-historic-park"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "location": "Old Town San Diego State Historic Park, La Plaza de Armas",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=30919",
+    "description": "A candlelit community procession, traditional songs and a plaza reception.",
+    "cost": "Free",
+    "allDay": false,
+    "start": "2026-12-19T17:00:00-08:00",
+    "end": "2026-12-19T19:00:00-08:00",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "poway-winter-festival-early-access-2027",
+    "title": "Poway Winter Festival: early-access hour",
+    "organizationIds": [
+      "city-of-poway-community-services"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "location": "Poway Community Park, 13094 Civic Center Dr, Poway",
+    "sourceUrl": "https://poway.org/m/calendar/event/detail/6125",
+    "description": "An early-access session with winter activities before the main festival.",
+    "cost": "Free",
+    "allDay": false,
+    "start": "2027-01-09T14:30:00-08:00",
+    "end": "2027-01-09T15:30:00-08:00",
+    "listingNote": "For people with disabilities and their families. Get a free wristband at check-in; no advance registration required.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "mission-valley-library-lunar-new-year-2027",
+    "title": "Lunar New Year at Mission Valley Library",
+    "organizationIds": [
+      "san-diego-public-library"
+    ],
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "location": "Mission Valley Library Community Room, 2123 Fenton Parkway",
+    "sourceUrl": "https://sandiego.events.mylibrary.digital/event?id=477196",
+    "description": "A Sichuan face-changing performance followed by a hands-on craft.",
+    "cost": "Free",
+    "allDay": false,
+    "start": "2027-01-21T16:00:00-08:00",
+    "end": "2027-01-21T17:00:00-08:00",
+    "listingNote": "Free walk-in. Recommended for ages 5 and up. For younger children who may find the performance intense, the library suggests coming after 4:15 pm.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "little-saigon-lunar-new-year-festival-2027",
+    "title": "Little Saigon Lunar New Year Festival",
+    "organizationIds": [
+      "little-saigon-san-diego"
+    ],
+    "sectionIds": [
+      "united-neighborhoods",
+      "global-impact"
+    ],
+    "location": "Officer Jeremy Henwood Memorial Park, 4455 Wightman St, City Heights",
+    "sourceUrl": "https://www.eventbrite.com/e/2027-sd-lunar-new-year-festival-tickets-2006609125912",
+    "description": "A City Heights Lunar New Year festival, distinct from the Tết Festival at Liberty Station.",
+    "cost": "Free",
+    "allDay": false,
+    "dateOnly": true,
+    "start": "2027-02-05",
+    "end": "2027-02-08",
+    "scheduleNote": "Fri 5–10 pm; Sat 11 am–10 pm; Sun 11 am–8 pm",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
+  },
+  {
+    "id": "black-san-diego-daygo-eatz-2027",
+    "title": "Daygo Eatz",
+    "organizationIds": [
+      "black-san-diego"
+    ],
+    "sectionIds": [
+      "united-neighborhoods",
+      "businesses-give-back"
+    ],
+    "location": "Marie Widman Memorial Park, 6785 Imperial Ave, Black Arts & Culture District",
+    "sourceUrl": "https://www.eventbrite.com/e/daygo-eatz-festival-tickets-2005308922970",
+    "description": "A Black History Month festival with local food, vendors and music.",
+    "cost": "Free",
+    "allDay": false,
+    "start": "2027-02-13T12:00:00-08:00",
+    "end": "2027-02-13T17:00:00-08:00",
+    "listingNote": "Free RSVP through the organizer.",
+    "status": "published",
+    "sourceType": "website",
+    "verifiedAt": "2026-12-18"
   }
 ];

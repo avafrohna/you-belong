@@ -390,6 +390,78 @@ export const communityOrganizations = [
     "organizationType": "Youth-led cultural event organizer",
     "profileSourceUrl": "https://www.sdtet.com/about.php",
     "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "old-town-san-diego-state-historic-park",
+    "name": "Old Town San Diego State Historic Park",
+    "description": "California State Parks preserves and interprets early San Diego history at Old Town and hosts public community programs.",
+    "neighborhood": "Old Town",
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "organizationType": "California State Parks historic park",
+    "website": "https://www.parks.ca.gov/?page_id=663",
+    "profileSourceUrl": "https://www.parks.ca.gov/?page_id=30919",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "city-of-poway-community-services",
+    "name": "City of Poway Community Services",
+    "description": "The City of Poway provides public recreation and neighborhood programs at parks and community facilities.",
+    "neighborhood": "Poway",
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "organizationType": "City recreation department",
+    "website": "https://poway.org/",
+    "profileSourceUrl": "https://poway.org/m/calendar/event/detail/6125",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "san-diego-public-library",
+    "name": "San Diego Public Library",
+    "description": "San Diego Public Library serves neighborhoods across the city with books, resources and public programs.",
+    "neighborhood": "San Diego",
+    "sectionIds": [
+      "united-neighborhoods"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "organizationType": "Public library system",
+    "website": "https://www.sandiego.gov/public-library",
+    "profileSourceUrl": "https://sandiego.events.mylibrary.digital/event?id=477196",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "little-saigon-san-diego",
+    "name": "Little Saigon San Diego",
+    "description": "Little Saigon San Diego organizes a community Lunar New Year festival celebrating Vietnamese and wider Asian cultures in City Heights.",
+    "neighborhood": "City Heights",
+    "sectionIds": [
+      "united-neighborhoods",
+      "global-impact"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "organizationType": "Neighborhood cultural event organizer",
+    "website": "https://www.eventbrite.com/e/2027-sd-lunar-new-year-festival-tickets-2006609125912",
+    "profileSourceUrl": "https://www.eventbrite.com/e/2027-sd-lunar-new-year-festival-tickets-2006609125912",
+    "reviewedAt": "2026-12-18"
+  },
+  {
+    "id": "black-san-diego",
+    "name": "Black San Diego",
+    "description": "Black San Diego supports local Black-owned businesses and brings together neighborhoods through events such as Daygo Eatz.",
+    "neighborhood": "Black Arts & Culture District",
+    "sectionIds": [
+      "united-neighborhoods",
+      "businesses-give-back"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "organizationType": "Local community event organizer",
+    "website": "https://ourbsd.com/",
+    "profileSourceUrl": "https://www.eventbrite.com/e/daygo-eatz-festival-tickets-2005308922970",
+    "reviewedAt": "2026-12-18"
   }
 ];
 
