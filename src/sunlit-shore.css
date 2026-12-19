@@ -378,11 +378,6 @@ h1 em, h2 em { color: var(--terracotta); }
   .footer-grid h2 { font-size: 10px; }
   .footer-note { font-size: 11px; }
 }
-@media (hover: none) {
-  .local-highlights-track { animation: none; transform: none; }
-  .local-highlights-window { overflow-x: auto; }
-  .local-highlights-copy { display: none; }
-}
 @media (max-width: 360px) {
     .hero .eyebrow { font-size: 7px; }
   .mission-section .community-facts { gap: 8px; }

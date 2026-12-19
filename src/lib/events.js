@@ -113,6 +113,15 @@ export function filterEvents(
           .includes(search)),
   );
 }
+export function upcomingCalendarEvents(records, now = new Date()) {
+  const today = sanDiegoDay(now);
+  const instant = new Date(now).getTime();
+  return publicEvents(records).filter((event) => {
+    if (event.status === "cancelled" || !event.start) return false;
+    if (event.dateOnly || event.allDay) return eventDays(event).last >= today;
+    return event.end ? Date.parse(event.end) > instant : Date.parse(event.start) >= instant;
+  });
+}
 export function upcomingEvents(records, organizationId, now = new Date()) {
   return publicEvents(records).filter(
     (event) =>

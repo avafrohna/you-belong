@@ -11,6 +11,7 @@ import {
   publicEvents,
   sanDiegoDay,
   shiftMonth,
+  upcomingCalendarEvents,
   upcomingEvents,
   undatedEvents,
   validateEventData,
@@ -268,4 +269,22 @@ test("a known date without a time is not described as an all-day event", () => {
   for (const change of [{ start: "2026-02-30" }, { allDay: true }, { end: "2026-10-04" }, { end: base.end }]) {
     assert.throws(() => validateEventData([{ ...event, ...change }], orgs, eventSections));
   }
+});
+
+test("mobile agenda includes ongoing and future events only, in Pacific chronological order", () => {
+  const entry = (title, start, options = {}) => ({ title, start, status: "published", allDay: false, ...options });
+  const records = [
+    entry("later", "2027-01-02T15:30:00-08:00"),
+    entry("past start only", "2027-01-02T10:00:00-08:00"),
+    entry("running", "2027-01-02T11:00:00-08:00", { end: "2027-01-02T14:00:00-08:00" }),
+    entry("already ended", "2027-01-02T09:00:00-08:00", { end: "2027-01-02T13:00:00-08:00" }),
+    entry("date only", "2027-01-03", { dateOnly: true }),
+    entry("ongoing all-day", "2027-01-01", { end: "2027-01-03", allDay: true }),
+    entry("past all-day", "2027-01-01", { end: "2027-01-02", allDay: true }),
+    entry("cancelled", "2027-01-03T12:00:00-08:00", { status: "cancelled" }),
+    entry("draft", "2027-01-04T12:00:00-08:00", { status: "draft" }),
+    entry("undated"),
+  ];
+  assert.deepEqual(upcomingCalendarEvents(records, "2027-01-02T13:00:00-08:00").map(e => e.title), ["ongoing all-day", "running", "later", "date only"]);
+  assert.deepEqual(upcomingCalendarEvents(records, "2027-01-03T08:01:00Z").map(e => e.title), ["date only"]);
 });

@@ -118,6 +118,18 @@ main:focus {
   font-size: 12px;
 }
 .local-highlights-window { flex: 1; min-width: 0; overflow: hidden; }
+.local-highlights-toggle {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  border: 0;
+  border-inline-start: 1px solid rgb(255 255 255 / 25%);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.local-highlights-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }
+.local-highlights[data-paused="true"] .local-highlights-track { animation-play-state: paused; }
 .local-highlights-track { display: flex; width: max-content; animation: local-highlights-scroll 105s linear infinite; }
 .local-highlights-track ul { display: flex; align-items: center; flex-shrink: 0; gap: 28px; list-style: none; margin: 0; padding: 0 0 0 28px; }
 .local-highlights-track li { display: flex; align-items: center; gap: 28px; white-space: nowrap; }
@@ -129,7 +141,7 @@ main:focus {
 .local-highlights a:focus-visible { outline: 2px solid var(--gold); outline-offset: -3px; }
 /* Avoid sticky hover and touch focus pausing the ticker on phones. */
 @media (hover: hover) and (pointer: fine) {
-  .local-highlights:hover .local-highlights-track { animation-play-state: paused; }
+  .local-highlights-window:hover .local-highlights-track { animation-play-state: paused; }
 }
 .local-highlights-window:has(a:focus-visible) .local-highlights-track { animation: none; transform: none; }
 .local-highlights-window:has(a:focus-visible) { overflow-x: auto; }
@@ -138,8 +150,10 @@ main:focus {
 @media (max-width: 600px) {
   .local-highlights-track ul { padding-left: 20px; gap: 20px; }
   .local-highlights-track li { gap: 20px; }
+  .local-highlights-toggle { min-height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .local-highlights-toggle { display: none; }
   .local-highlights-track { animation: none; transform: none; }
   .local-highlights-window { overflow-x: auto; }
   .local-highlights-copy { display: none; }
@@ -2352,3 +2366,28 @@ p.community-facts-source,
 .calendar-month-choices button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .calendar-month-choices button:hover { border-color: var(--green); }
 @media(max-width: 600px) { .calendar-month-choices { gap: 6px; } .calendar-month-choices button { flex: 1; padding-inline: 7px; font-size: 11px; } }
+
+
+/* Lead with the upcoming agenda on phones, while keeping the month view available. */
+.mobile-calendar-controls,
+.mobile-calendar-agenda { display: none; }
+@media (max-width: 760px) {
+  .calendar-section > .calendar-filters:not(.mobile-open),
+  .calendar-month-view:not(.mobile-open) { display: none; }
+  .mobile-calendar-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .mobile-calendar-controls button,
+  .mobile-agenda-more {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    min-height: 44px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--paper); color: var(--ink); font: 600 13px var(--sans); cursor: pointer;
+  }
+  .mobile-calendar-controls button[aria-expanded="true"] { border-color: var(--ink); }
+  .mobile-calendar-agenda { display: block; }
+  .mobile-calendar-agenda .event-list-heading { margin-top: 0; }
+  .mobile-calendar-agenda .event-list-heading p { margin: 5px 0 0; color: var(--muted); font-size: 12px; }
+  .mobile-calendar-agenda .event-card { padding: 16px; }
+  .mobile-calendar-agenda .event-card h3 { font-size: 20px; }
+  .mobile-calendar-agenda .event-card-copy > p:not([class]),
+  .mobile-calendar-agenda .event-source-note { display: none; }
+  .mobile-agenda-more { margin-top: 16px; }
+}

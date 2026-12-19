@@ -28,19 +28,24 @@ import {
   publicEvents,
   sanDiegoDay,
   shiftMonth,
+  upcomingCalendarEvents,
   upcomingEvents,
   undatedEvents,
 } from "../lib/events.js";
 
-function useToday() {
-  const [today, setToday] = useState(null);
+function useCalendarClock() {
+  const [now, setNow] = useState(null);
   useEffect(() => {
-    const update = () => setToday(sanDiegoDay());
+    const update = () => setNow(new Date());
     update();
     const timer = setInterval(update, 60_000);
     return () => clearInterval(timer);
   }, []);
-  return today;
+  return now;
+}
+function useToday() {
+  const now = useCalendarClock();
+  return now ? sanDiegoDay(now) : null;
 }
 export function EventList({ items, Link }) {
   return (
@@ -123,7 +128,8 @@ const toggle = (values, value) =>
     ? values.filter((item) => item !== value)
     : [...values, value];
 export function CalendarPage({ Link, initialParams = "" }) {
-  const today = useToday();
+  const now = useCalendarClock();
+  const today = now ? sanDiegoDay(now) : null;
   const collection = publicEvents(events);
   const params = new URLSearchParams(initialParams);
   const selectableOrgs = organizations;
@@ -148,6 +154,9 @@ export function CalendarPage({ Link, initialParams = "" }) {
   const [query, setQuery] = useState("");
   const [orgQuery, setOrgQuery] = useState("");
   const [selectedDay, setSelectedDay] = useState(null);
+  const [showMonth, setShowMonth] = useState(Boolean(chosenMonth));
+  const [showFilters, setShowFilters] = useState(false);
+  const [showAllUpcoming, setShowAllUpcoming] = useState(false);
   const featuredMonths = today ? calendarWindow(today) : [];
   const month = chosenMonth || featuredMonths[0];
   const filtered = filterEvents(
@@ -155,6 +164,8 @@ export function CalendarPage({ Link, initialParams = "" }) {
     { sectionIds, organizationIds, query },
     organizations,
   );
+  const upcoming = now ? upcomingCalendarEvents(filtered, now) : [];
+  const mobileItems = showAllUpcoming ? upcoming : upcoming.slice(0, 4);
   const monthEvents = month
     ? filtered.filter((event) => occursInMonth(event, month))
     : [];
@@ -192,7 +203,16 @@ export function CalendarPage({ Link, initialParams = "" }) {
         className="section-shell calendar-section"
         aria-label="Community events"
       >
-        <div className="calendar-filters">
+        <div className="mobile-calendar-controls" role="group" aria-label="Calendar controls">
+          <button type="button" aria-expanded={showFilters} aria-controls="event-calendar-filters" onClick={() => setShowFilters(!showFilters)}>
+            {showFilters ? "Hide filters" : "Search & filters"}
+          </button>
+          <button type="button" aria-expanded={showMonth} aria-controls="event-calendar-month-view" onClick={() => setShowMonth(!showMonth)}>
+            <CalendarDays size={16} aria-hidden="true" />
+            {showMonth ? "Back to upcoming events" : "View month grid"}
+          </button>
+        </div>
+        <div id="event-calendar-filters" className={`calendar-filters${showFilters ? " mobile-open" : ""}`}>
           <fieldset>
             <legend>What brings you here?</legend>
             <p className="filter-hint">Choose any combination of sections.</p>
@@ -286,6 +306,31 @@ export function CalendarPage({ Link, initialParams = "" }) {
             </div>
           )}
         </div>
+        {!showMonth && <section className="mobile-calendar-agenda" aria-labelledby="upcoming-mobile-heading">
+          <div className="event-list-heading">
+            <div>
+              <h2 id="upcoming-mobile-heading">Upcoming events</h2>
+              <p>San Diego time (PT)</p>
+            </div>
+          </div>
+          {now && <p className="sr-only" role="status">{upcoming.length} upcoming events</p>}
+          {!now ? <p className="calendar-loading" role="status">Loading upcoming events…</p> : mobileItems.length ? (
+            <>
+              <EventList items={mobileItems} Link={Link} />
+              {upcoming.length > 4 && <button className="mobile-agenda-more" type="button" onClick={() => setShowAllUpcoming(!showAllUpcoming)}>
+                {showAllUpcoming ? "Show fewer events" : `Show all ${upcoming.length} upcoming events`}
+              </button>}
+            </>
+          ) : (
+            <div className="calendar-empty">
+              <CalendarDays size={28} aria-hidden="true" />
+              <h3>{hasFilters ? "No upcoming events match your filters." : "No upcoming events listed yet."}</h3>
+              <p>{hasFilters ? "Try another search or clear your filters." : "Check the month grid for past listings, or check back for new events."}</p>
+              {Boolean(hasFilters) && <button className="clear-filters" type="button" onClick={reset}>Clear filters</button>}
+            </div>
+          )}
+        </section>}
+        <div id="event-calendar-month-view" className={`calendar-month-view${showMonth ? " mobile-open" : ""}`}>
         {month ? (
           <>
             <div className="calendar-toolbar">
@@ -311,7 +356,7 @@ export function CalendarPage({ Link, initialParams = "" }) {
                   type="button"
                   onClick={() => changeMonth(featuredMonths[0])}
                 >
-                  Upcoming
+                  This month
                 </button>
                 <button
                   type="button"
@@ -438,7 +483,7 @@ export function CalendarPage({ Link, initialParams = "" }) {
                 <h2>
                   {selectedDay
                     ? dayLabel(selectedDay)
-                    : `Coming up in ${monthLabel(month)}`}
+                    : `Events in ${monthLabel(month)}`}
                 </h2>
               </div>
               {selectedDay && (
@@ -489,6 +534,7 @@ export function CalendarPage({ Link, initialParams = "" }) {
             Loading the calendar…
           </p>
         )}
+        </div>
       </section>
       <EventRequest />
     </>

@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Pause, Play } from "lucide-react";
 import { currentHighlights } from "../data/local-highlights.js";
 import { sanDiegoDay } from "../lib/events.js";
 
 export function LocalHighlights() {
   const [today, setToday] = useState(null);
+  const [paused, setPaused] = useState(false);
   useEffect(() => {
     const update = () => setToday(sanDiegoDay());
     update();
@@ -13,7 +14,7 @@ export function LocalHighlights() {
   }, []);
   const highlights = currentHighlights(today);
   return (
-    <aside className="local-highlights" aria-label="San Diego local events">
+    <aside className="local-highlights" data-paused={paused || undefined} aria-label="San Diego local events">
       <div className="local-highlights-window" id="local-highlights-list" onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.scrollLeft = 0;
       }}>
@@ -34,6 +35,15 @@ export function LocalHighlights() {
           ))}
         </div>
       </div>
+      <button
+        className="local-highlights-toggle"
+        type="button"
+        aria-controls="local-highlights-list"
+        aria-label={paused ? "Resume event ticker" : "Pause event ticker"}
+        onClick={() => setPaused((value) => !value)}
+      >
+        {paused ? <Play size={14} aria-hidden="true" /> : <Pause size={14} aria-hidden="true" />}
+      </button>
     </aside>
   );
 }
