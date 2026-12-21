@@ -4,10 +4,10 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { getPageMeta, routeMetadata, SITE_URL } from "../src/seo.js";
 import { events } from "../src/data/events.js";
-import { organizations } from "../src/data/organizations.js";
+import { communityOrganizations, organizations } from "../src/data/organizations.js";
 import { eventSections } from "../src/data/event-sections.js";
 import { validateEventData } from "../src/lib/events.js";
-validateEventData(events, organizations, eventSections);
+validateEventData(events, communityOrganizations, eventSections);
 
 const projectRoot = fileURLToPath(new URL("../", import.meta.url));
 const read = (file) => readFile(path.join(projectRoot, file), "utf8");

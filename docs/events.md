@@ -11,6 +11,8 @@ no local event detail pages. Organization profiles have prominent website links.
 
 ## Add an organization manually
 
+Only set `directoryApproved: true` with Ava’s express approval for that specific directory listing. Leave the field unset for calendar-only hosts. Approval of an event does not authorize adding or restoring a directory listing.
+
 Add an object to `communityOrganizations` in `src/data/organizations.js`:
 
 ```js

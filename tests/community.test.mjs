@@ -4,17 +4,17 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createServer } from 'vite';
 import { events } from '../src/data/events.js';
-import { organizations } from '../src/data/organizations.js';
+import { communityOrganizations, organizations } from '../src/data/organizations.js';
 import { eventSections } from '../src/data/event-sections.js';
 import { validateEventData } from '../src/lib/events.js';
 
 test('published collection uses real organizations and reviewed standalone events', () => {
-  validateEventData(events, organizations, eventSections);
+  validateEventData(events, communityOrganizations, eventSections);
   assert.ok(organizations.length > 0);
   assert.ok(organizations.every((org) => !org.isExample));
   assert.ok(!organizations.some((org) => org.id === 'house-of-palestine'));
   assert.ok(organizations.some((org) => org.id === 'house-of-pacific-relations'));
-  assert.ok(organizations.some((org) => org.id === 'san-diego-foundation'));
+  assert.ok(!organizations.some((org) => org.id === 'san-diego-foundation'));
   assert.ok(events.every((event) => !event.isExample && !event.rrule && !event.recurrence));
 });
 

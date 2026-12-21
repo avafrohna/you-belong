@@ -11,7 +11,7 @@ import {
   X,
 } from "lucide-react";
 import { events } from "../data/events.js";
-import { organizations, organizationPath } from "../data/organizations.js";
+import { communityOrganizations, organizations, organizationPath } from "../data/organizations.js";
 import { eventSections } from "../data/event-sections.js";
 import { EventRequest } from "./EventRequest.jsx";
 import {
@@ -84,13 +84,15 @@ export function EventList({ items, Link }) {
               {event.listingNote && <p className="event-listing-note">{event.listingNote}</p>}
               <p className="event-hosts">
                 {event.organizationIds.map((id, index) => {
-                  const org = organizations.find(
+                  const org = communityOrganizations.find(
                     (organization) => organization.id === id,
                   );
                   return org ? (
                     <span key={id}>
                       {index > 0 && " + "}
-                      <Link href={organizationPath(org)}>{org.name}</Link>
+                      {org.directoryApproved === true
+                        ? <Link href={organizationPath(org)}>{org.name}</Link>
+                        : org.name}
                     </span>
                   ) : null;
                 })}
@@ -133,7 +135,10 @@ export function CalendarPage({ Link, initialParams = "" }) {
   const today = now ? sanDiegoDay(now) : null;
   const collection = publicEvents(events);
   const params = new URLSearchParams(initialParams);
-  const selectableOrgs = organizations;
+  const hostIds = new Set(collection.flatMap(event => event.organizationIds));
+  const selectableOrgs = communityOrganizations.filter(org =>
+    organizations.includes(org) || hostIds.has(org.id),
+  );
   const initialMonth = params.get("month");
   const [chosenMonth, setChosenMonth] = useState(
     /^\d{4}-(0[1-9]|1[0-2])$/.test(initialMonth || "") &&
@@ -163,7 +168,7 @@ export function CalendarPage({ Link, initialParams = "" }) {
   const filtered = filterEvents(
     collection,
     { sectionIds, organizationIds, query },
-    organizations,
+    selectableOrgs,
   );
   const upcoming = now ? upcomingCalendarEvents(filtered, now) : [];
   const mobileItems = showAllUpcoming ? upcoming : upcoming.slice(0, 4);

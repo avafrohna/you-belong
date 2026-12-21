@@ -2,6 +2,7 @@
 export const communityOrganizations = [
   {
     "id": "activist-san-diego",
+    "directoryApproved": true,
     "name": "Activist San Diego",
     "description": "Activist San Diego connects people and organizations working for social justice through community organizing, education, and media. Its public community calendar helps residents discover local gatherings and opportunities to get involved.",
     "sectionIds": [
@@ -16,6 +17,7 @@ export const communityOrganizations = [
   },
   {
     "id": "alliance-san-diego",
+    "directoryApproved": true,
     "name": "Alliance San Diego",
     "description": "Alliance San Diego brings neighbors together to build community power and protect human dignity. Its work combines civic education, leadership development, human-rights advocacy, and immigration legal assistance.",
     "sectionIds": [
@@ -30,6 +32,7 @@ export const communityOrganizations = [
   },
   {
     "id": "border-angels",
+    "directoryApproved": true,
     "name": "Border Angels",
     "description": "Border Angels supports migrants and refugees through humanitarian aid, education, and advocacy in the U.S.–Mexico border region. Its programs include desert water drops, assistance to migrant shelters, and outreach to day laborers.",
     "sectionIds": [
@@ -59,6 +62,7 @@ export const communityOrganizations = [
   },
   {
     "id": "heal-palestine",
+    "directoryApproved": true,
     "name": "HEAL Palestine",
     "description": "HEAL Palestine supports Palestinian children and communities through healthcare, education, humanitarian aid, and leadership programs. San Diego supporters have participated in local fundraising, connecting community action here with assistance abroad.",
     "sectionIds": [
@@ -72,6 +76,7 @@ export const communityOrganizations = [
   },
   {
     "id": "house-of-pacific-relations",
+    "directoryApproved": true,
     "name": "House of Pacific Relations International Cottages",
     "description": "The International Cottages in Balboa Park bring together cultural houses representing communities from around the world. Open houses and lawn programs invite visitors to discover food, music, dance, history, and traditions through local volunteers.",
     "sectionIds": [
@@ -86,6 +91,7 @@ export const communityOrganizations = [
   },
   {
     "id": "irc-san-diego",
+    "directoryApproved": true,
     "name": "International Rescue Committee in San Diego",
     "description": "IRC’s San Diego office helps refugees, asylum seekers, and other immigrants rebuild their lives. Local programs support employment, education, youth, wellbeing, small-business development, and access to immigration legal services.",
     "sectionIds": [
@@ -100,6 +106,7 @@ export const communityOrganizations = [
   },
   {
     "id": "jvp-san-diego",
+    "directoryApproved": true,
     "name": "Jewish Voice for Peace San Diego",
     "description": "The San Diego chapter of Jewish Voice for Peace brings together anti-Zionist Jews and allies advocating for Palestinian freedom and equal rights. It offers ways to learn, build community, and participate in collective advocacy.",
     "sectionIds": [
@@ -114,6 +121,7 @@ export const communityOrganizations = [
   },
   {
     "id": "just-education-collective",
+    "directoryApproved": true,
     "name": "JUST Education Collective",
     "description": "A women-owned grassroots collective supporting families, students, caregivers, and educators across San Diego County. Through mutual aid, resource sharing, storytelling, and advocacy, it helps communities respond to inequity in K–12 education.",
     "sectionIds": [
@@ -128,6 +136,7 @@ export const communityOrganizations = [
   },
   {
     "id": "the-justice-workshop",
+    "directoryApproved": true,
     "name": "The Justice Workshop",
     "description": "The Justice Workshop is a San Diego organization working on criminal, economic, and electoral justice through education and community outreach. Its Choice Voting campaign promotes electoral reform and offers ways for residents to learn, volunteer, and get involved.",
     "sectionIds": [
@@ -142,6 +151,7 @@ export const communityOrganizations = [
   },
   {
     "id": "kitchens-for-good",
+    "directoryApproved": true,
     "name": "Kitchens for Good",
     "description": "Kitchens for Good helps San Diegans build careers and food businesses through culinary apprenticeships, paid work experience, and entrepreneurship support. Its kitchenware shop, cooking classes, and other social enterprises help fund this work and create opportunities for the community.",
     "sectionIds": [
@@ -156,6 +166,7 @@ export const communityOrganizations = [
   },
   {
     "id": "karama",
+    "directoryApproved": true,
     "name": "KARAMA",
     "description": "KARAMA promotes understanding of the Arab and Islamic worlds, with particular attention to Palestinian experiences. Its cultural and educational work includes the San Diego Arab Film Festival, which shares stories from and about Arab communities.",
     "sectionIds": [
@@ -172,6 +183,7 @@ export const communityOrganizations = [
   },
   {
     "id": "kind-hearts-san-diego",
+    "directoryApproved": true,
     "name": "Kind Hearts San Diego",
     "description": "Kind Hearts welcomes refugees and newcomers through practical assistance, donated resources, and community support. Based in La Mesa, it brings volunteers together to help families build connections and settle into life in San Diego.",
     "sectionIds": [
@@ -185,6 +197,7 @@ export const communityOrganizations = [
   },
   {
     "id": "license-to-freedom",
+    "directoryApproved": true,
     "name": "License to Freedom",
     "description": "Based in El Cajon, License to Freedom supports refugee and immigrant communities across San Diego County. Its work includes domestic violence advocacy, mental health counseling, legal aid, housing support, and youth and family programs. It helps survivors and families build safety, independence, and community connections.",
     "sectionIds": [
@@ -199,6 +212,7 @@ export const communityOrganizations = [
   },
   {
     "id": "media-arts-center-san-diego",
+    "directoryApproved": true,
     "name": "Media Arts Center San Diego",
     "description": "Media Arts Center San Diego expands access to filmmaking, creative learning, and community storytelling. Its programs include youth media education, Digital Gym Cinema, and the San Diego Latino Film Festival, creating space for underrepresented voices and shared cultural experiences.",
     "sectionIds": [
@@ -213,6 +227,7 @@ export const communityOrganizations = [
   },
   {
     "id": "pcrf-san-diego",
+    "directoryApproved": true,
     "name": "Palestine Children’s Relief Fund — San Diego",
     "description": "PCRF’s San Diego chapter connects local volunteers with efforts to support children’s medical care and humanitarian needs in Palestine and the wider region. Chapters raise awareness and funds and help support children receiving treatment.",
     "sectionIds": [
@@ -226,6 +241,7 @@ export const communityOrganizations = [
   },
   {
     "id": "pana",
+    "directoryApproved": true,
     "name": "Partnership for the Advancement of New Americans (PANA)",
     "description": "PANA is a refugee-founded and refugee-led organization building belonging and civic power. It supports community leadership, policy advocacy, and storytelling so refugee and immigrant communities can shape the decisions that affect their lives.",
     "sectionIds": [
@@ -240,6 +256,7 @@ export const communityOrganizations = [
   },
   {
     "id": "pathways-to-citizenship",
+    "directoryApproved": true,
     "name": "Pathways to Citizenship",
     "description": "Pathways helps immigrant families navigate citizenship and other immigration processes through legal assistance and education. Its San Diego County programs include citizenship-test preparation and opportunities for community members to volunteer as tutors.",
     "sectionIds": [
@@ -267,6 +284,7 @@ export const communityOrganizations = [
   },
   {
     "id": "sister-cities-project",
+    "directoryApproved": true,
     "name": "Sister Cities Project",
     "description": "Sister Cities Project connects San Diego communities to advance racial and economic equity. Through community partnerships, cultural exchanges, entrepreneurship support, and educational opportunities, it builds relationships and expands opportunities for Black communities and other communities of color.",
     "sectionIds": [
@@ -281,6 +299,7 @@ export const communityOrganizations = [
   },
   {
     "id": "san-diego-organizing-project",
+    "directoryApproved": true,
     "name": "San Diego Organizing Project",
     "description": "A multifaith network that helps San Diego County residents organize around shared concerns. Its campaigns address housing, immigration, justice-system reform, and public accountability through community leadership and collective action.",
     "sectionIds": [
@@ -295,6 +314,7 @@ export const communityOrganizations = [
   },
   {
     "id": "san-diego-refugee-communities-coalition",
+    "directoryApproved": true,
     "name": "San Diego Refugee Communities Coalition",
     "description": "A coalition of community-based organizations supporting refugee communities across San Diego County. Members coordinate work on health, housing, economic opportunity, and other priorities, centering the knowledge and leadership of the communities they serve.",
     "sectionIds": [
@@ -351,6 +371,7 @@ export const communityOrganizations = [
   },
   {
     "id": "worldbeat-cultural-center",
+    "directoryApproved": true,
     "name": "WorldBeat Cultural Center",
     "neighborhood": "Balboa Park",
     "description": "WorldBeat Cultural Center presents music, arts and cultural programs that celebrate African and Indigenous cultures and San Diego’s diverse communities.",
@@ -379,6 +400,7 @@ export const communityOrganizations = [
   },
   {
     "id": "vietnamese-american-youth-alliance",
+    "directoryApproved": true,
     "name": "Vietnamese American Youth Alliance",
     "neighborhood": "San Diego",
     "description": "Vietnamese American Youth Alliance organizes San Diego’s Tết Festival, a community celebration of Vietnamese culture and Lunar New Year.",
@@ -435,6 +457,7 @@ export const communityOrganizations = [
   },
   {
     "id": "little-saigon-san-diego",
+    "directoryApproved": true,
     "name": "Little Saigon San Diego",
     "description": "Little Saigon San Diego organizes a community Lunar New Year festival celebrating Vietnamese and wider Asian cultures in City Heights.",
     "neighborhood": "City Heights",
@@ -465,6 +488,7 @@ export const communityOrganizations = [
   }
 ];
 
-export const organizations = communityOrganizations;
+// Event approval never grants directory approval. Only opt in with Ava's express approval.
+export const organizations = communityOrganizations.filter(org => org.directoryApproved === true);
 export const organizationPath = (organization) => `/organizations/${organization.id}`;
 export const getOrganization = (id) => organizations.find((organization) => organization.id === id);
