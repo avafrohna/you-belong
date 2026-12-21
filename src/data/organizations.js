@@ -61,6 +61,22 @@ export const communityOrganizations = [
     "reviewedAt": "2026-09-25"
   },
   {
+    "id": "cocio",
+    "directoryApproved": true,
+    "name": "Coalición de Comunidades Indígenas de Oaxaca (COCIO)",
+    "neighborhood": "North County",
+    "description": "Indigenous Oaxacan families in San Diego’s North County lead COCIO entirely through volunteer work. Their annual Guelaguetza festival celebrates the music and dance of Oaxaca’s eight regions. Festival proceeds have helped fund cultural and infrastructure projects in members’ hometowns in Oaxaca.",
+    "sectionIds": [
+      "united-neighborhoods",
+      "global-impact"
+    ],
+    "primarySectionId": "united-neighborhoods",
+    "organizationType": "Volunteer-led cultural coalition",
+    "website": "https://cocioguelaguetza.com/120-2/",
+    "profileSourceUrl": "https://cocioguelaguetza.com/120-2/",
+    "reviewedAt": "2026-12-21"
+  },
+  {
     "id": "heal-palestine",
     "directoryApproved": true,
     "name": "HEAL Palestine",

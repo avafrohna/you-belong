@@ -1,4 +1,12 @@
-# Homepage photograph
+# Site photography
+
+## Guelaguetza
+
+Original photographs supplied by the You Belong San Diego team. The homepage uses
+`celebration-duet.webp` and `celebration-mask.webp`.
+Our Story uses `celebration-stage.webp`. Web copies omit camera and location metadata.
+
+## Earlier Balboa Park photograph
 
 - Local asset: `san-diego-real.jpg`
 - Title: **California tower gardens at Balboa Park 2022**
@@ -16,7 +24,7 @@ This is a real photograph, not AI-generated imagery. Wikimedia Commons identifie
 
 Suggested optional credit: "Balboa Park photo: Librarybell / Wikimedia Commons (CC0)."
 
-## Current homepage collage (30 September 2026)
+## Previous homepage collage (30 September 2026)
 
 Real photographs displayed with CSS crops; no generative edits. The site owner selected these photographs and requested publication with source acknowledgements. No reuse license or photographer permission has been verified for these three images. A source acknowledgement is not a claim of permission or ownership.
 
@@ -24,4 +32,4 @@ Real photographs displayed with CSS crops; no generative edits. The site owner s
 - `sicilian-festival.jpg`: **Sicilian Festival, Little Italy**. Photographer not identified. User-supplied image, 1000 × 665. The downloaded file's source metadata identifies [this Yelp-hosted image](https://s3-media0.fl.yelpcdn.com/bphoto/Tft6cFD9BWFhrhTpfzVP4Q/o.jpg). The visible banner identifies the Sicilian Festival; it must not be captioned as Mexican dance.
 - `oceanside-sunset-market.jpg`: **Oceanside Sunset Market**. Photographer not identified. Via [101 Things To Do](https://101thingstodosw.com/san-diego/oceanside-sunset-market-street-fair-1/). [Source image](https://101thingstodosw.com/san-diego/wp-content/uploads/2019/10/Oceanside-Sunset-Market-Street-Fair-1-750x430.jpg), 750 × 430.
 
-Visitors can open the homepage Photo credits disclosure for these acknowledgements and original source links.
+The current homepage retains the Little Italy photograph in the smaller left circle.

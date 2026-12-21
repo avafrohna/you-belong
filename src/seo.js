@@ -11,19 +11,19 @@ export const routeMetadata = {
   "/": {
     title: "You Belong San Diego | Where Community Meets Conscience",
     description:
-      "Where community meets conscience. Connect across San Diego neighborhoods, support local good, and help advance human rights through local and global action.",
+      "Find grassroots organizations in San Diego working toward peace and protecting human rights. Explore local events and ways to support these groups directly.",
     robots: "index, follow, max-image-preview:large",
   },
   "/explore": {
     title: "Explore Our Mission | You Belong San Diego",
     description:
-      "Explore our mission to connect San Diego neighborhoods, support businesses that give back, and turn shared values into local and global action.",
+      "Explore grassroots organizations and local businesses in San Diego by cause, from neighborhood projects to human rights and global action.",
     robots: "index, follow, max-image-preview:large",
   },
   "/about": {
     title: "About Us | You Belong San Diego",
     description:
-      "Learn about You Belong San Diego, our commitment to community and human rights, and how to get involved in building a more connected San Diego.",
+      "Learn how You Belong San Diego helps neighbors find and support small, community-led nonprofits working on the front lines across San Diego County.",
     robots: "index, follow, max-image-preview:large",
   },
   "/calendar": {
@@ -53,7 +53,7 @@ export const routeMetadata = {
   },
   "/directory": {
     title: "San Diego Organization Directory | You Belong San Diego",
-    description: "Meet San Diego community organizations, arts nonprofits, advocacy groups, and local chapters. Explore their work, websites, and upcoming events.",
+    description: "Meet grassroots nonprofits, community groups, and local chapters in San Diego. Explore their work, websites, and upcoming events.",
     robots: "index, follow, max-image-preview:large",
   },
   "/united-neighborhoods": {

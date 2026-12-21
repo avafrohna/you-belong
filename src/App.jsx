@@ -284,9 +284,9 @@ function SiteHeader({ currentPath }) {
 }
 function HomePage() {
   const collagePhotos = [
-    { className: "collage-gathering", src: "/assets/ocean-beach-community.jpg", alt: "Neighbors filling the street between stalls at Ocean Beach Farmers Market", caption: "Ocean Beach Farmers Market", width: 4288, height: 2848 },
-    { className: "collage-food", src: "/assets/sicilian-festival.jpg", alt: "A costumed dancer and festivalgoers dancing together at the Sicilian Festival", caption: "Sicilian Festival · Little Italy", width: 1000, height: 665 },
-    { className: "collage-market", src: "/assets/oceanside-sunset-market.jpg", alt: "Crowds exploring Oceanside Sunset Market beneath evening string lights", caption: "Oceanside Sunset Market", width: 750, height: 430 },
+    { className: "collage-duet", src: "/assets/celebration-duet.webp", alt: "Two Guelaguetza dancers face each other, one swirling a blue skirt and the other wearing a red shirt and black hat", width: 960, height: 960 },
+    { className: "collage-italy", src: "/assets/sicilian-festival.jpg", alt: "A dancer with a basket joins festivalgoers in a street dance at Little Italy’s Sicilian Festival", width: 1000, height: 665 },
+    { className: "collage-mask", src: "/assets/celebration-mask.webp", alt: "A towering red mask with curved horns rises above the procession", width: 600, height: 800 },
   ];
   return (
     <>
@@ -316,15 +316,15 @@ function HomePage() {
             <em>Put down roots.</em>
           </h1>
           <p>
-            San Diego is more than sunshine and coastlines. It’s a place shaped
-            by many cultures, languages, and people who care. Whether you’ve
-            just arrived or been here for years,
-            connect with others who believe change starts locally and ripples
-            globally.
+            Discover <strong>San Diego’s grassroots organizations</strong>{" "}
+            working toward peace, protecting human rights, and strengthening
+            our communities. We shine a light on the small, community-led groups
+            doing meaningful work, often with limited resources, and help you
+            find ways to support them directly.
           </p>
           <div className="button-row">
-            <Link className="button primary" href="/explore">
-              Find your starting point{" "}
+            <Link className="button primary" href="/directory">
+              Meet local groups{" "}
               <ArrowRight size={18} aria-hidden="true" />
             </Link>
             <Link className="text-link" href="/about">
@@ -332,8 +332,7 @@ function HomePage() {
             </Link>
           </div>
           <div className="hero-footnote">
-            <span className="small-dot" /> A growing community project. Always
-            free to explore.
+            <span className="small-dot" /> Handpicked by our team. Always free to explore.
           </div>
         </div>
         <figure className="hero-visual community-collage">
@@ -341,24 +340,26 @@ function HomePage() {
             {collagePhotos.map((photo, index) => (
               <div className={`collage-photo ${photo.className}`} key={photo.src}>
                 <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority={index === 0 ? "high" : undefined} />
-                <span className="collage-caption">{photo.caption}</span>
               </div>
             ))}
-            <span className="collage-seal" aria-hidden="true">So many stories.<br /><em>One community.</em></span>
+            <span className="collage-seal">
+              Rooted in community.<br /><em>United for peace.</em>
+            </span>
           </div>
           <figcaption>
-            <span>Good things start close to home.</span>
-            <details className="collage-credits">
-              <summary>Photo credits</summary>
-              <div>
-                <p>Real photographs of San Diego community celebrations, cropped to fit this collage.</p>
-                <p><a href="https://oceanbeachsandiego.com/media/photos/ob-farmers-market-wednesdays-now-open" target="_blank" rel="noreferrer">Ocean Beach Farmers Market</a> · Photo by Josh Utley, via Ocean Beach MainStreet Association.</p>
-                <p><a href="https://s3-media0.fl.yelpcdn.com/bphoto/Tft6cFD9BWFhrhTpfzVP4Q/o.jpg" target="_blank" rel="noreferrer">Sicilian Festival</a> · Image via Yelp; photographer not identified.</p>
-                <p><a href="https://101thingstodosw.com/san-diego/oceanside-sunset-market-street-fair-1/" target="_blank" rel="noreferrer">Oceanside Sunset Market</a> · Image via 101 Things To Do; photographer not identified.</p>
-              </div>
-            </details>
+            <span>Guelaguetza · You Belong San Diego</span>
+            <span>Little Italy’s Sicilian Festival · <a href="https://s3-media0.fl.yelpcdn.com/bphoto/Tft6cFD9BWFhrhTpfzVP4Q/o.jpg" target="_blank" rel="noreferrer">Yelp</a></span>
           </figcaption>
         </figure>
+      </section>
+      <section className="grassroots-section section-shell" aria-labelledby="grassroots-title">
+        <h2 id="grassroots-title">Why <em>grassroots?</em></h2>
+        <p>
+          Some of the people making the greatest difference in our communities
+          are also the hardest to find. They work with limited funding, rely
+          on volunteers, and respond directly to the needs of their neighbors.
+          We believe they deserve to be seen, heard, and supported.
+        </p>
       </section>
       <NewsletterSignup welcome />
       <section
@@ -372,8 +373,8 @@ function HomePage() {
             <h2 id="explore-title">What brings you here?</h2>
           </div>
           <p>
-            Four ways to connect, share your values, and make a difference—from
-            your own neighborhood to the wider world.
+            Start with a cause close to your heart. Find out who’s already
+            working on it in your neighborhood and where you can lend a hand.
           </p>
         </div>
         <div className="category-grid">
@@ -426,9 +427,15 @@ function HomePage() {
             and working toward peace, near and far.
           </p>
           <p>
-            From neighborhood initiatives to global causes, we bring people,
-            stories, and movements together. We also shine a light on local
-            businesses that go beyond profit, give back, and lift up
+            When we choose groups to feature, we look at who leads the work.
+            In North County, Indigenous Oaxacan families volunteer together
+            through <Link href="/organizations/cocio">COCIO</Link> to put on
+            the annual Guelaguetza festival. Refugees founded and
+            lead <Link href="/organizations/pana">PANA</Link> so their
+            communities can shape local decisions.
+          </p>
+          <p>
+            We also highlight local businesses that give back and lift up
             marginalized communities.
           </p>
           <p>
@@ -455,9 +462,9 @@ function ExplorePage() {
           <em>make a difference.</em>
         </h1>
         <p>
-          Belonging grows when shared values become shared action. These four
-          parts of You Belong San Diego connect neighborhood life with the
-          causes and communities that matter, near and far.
+          Start with a cause you care about. Meet the grassroots groups and
+          local businesses working on it, find their next event, or ask how
+          you can lend a hand.
         </p>
       </section>
       <section
@@ -514,8 +521,9 @@ function Callout() {
           <div className="eyebrow">Help shape what comes next</div>
           <h2>Know a little local good?</h2>
           <p>
-            A welcoming group. A business that gives back. A cause worth showing
-            up for. We’d love to hear about it.
+            Know a grassroots group doing a lot with a little, or a local
+            business that gives back? Tell us what they do and how neighbors
+            can help.
           </p>
         </div>
         <a
@@ -545,7 +553,7 @@ function OrganizationDirectoryPage({ initialParams = "", section }) {
       <section className={`page-hero section-shell directory-hero section-${section?.id || "united-neighborhoods"}`}>
         <div className="eyebrow">Local roots. Shared purpose.</div>
         <h1>{section ? section.name : <>Find your people.<br /><em>Make a little good.</em></>}</h1>
-        <p>{section?.description || "Meet the organizations connecting San Diego, standing up for human rights, and making a difference near and far. Find their work, their websites, and their upcoming events."}</p>
+        <p>{section?.description || "Meet the grassroots organizations connecting San Diego, standing up for human rights, and making a difference near and far. Explore their work, visit their websites, and find their upcoming events."}</p>
         {section && <Link className="text-link listing-detail-link" href="/directory">Browse all organizations <ArrowRight size={17} aria-hidden="true" /></Link>}
       </section>
       <section className="section-shell directory-section" aria-label="Organization directory">
@@ -625,6 +633,14 @@ function AboutPage() {
             <br />
             Shared values.
           </h2>
+          <img
+            className="story-photo"
+            src="/assets/celebration-stage.webp"
+            alt="Dancers perform beneath palm trees at Guelaguetza"
+            width="1440"
+            height="1080"
+            loading="lazy"
+          />
         </div>
         <div>
           <p>
@@ -632,6 +648,14 @@ function AboutPage() {
             who care. Whether you’ve just arrived or you’ve been here for years,
             this is your space to connect with others who believe that
             meaningful change starts locally and ripples globally.
+          </p>
+          <p>
+            Some of the smallest grassroots nonprofits in San Diego have
+            little funding to spread the word about their work. We want
+            to make them easier to find. Each group leads its own work and
+            decides what support would help most. Our free directory and
+            calendar point you straight to them, so you can ask what’s
+            needed, volunteer your time, or show up at their next event.
           </p>
           <p>
             Across San Diego County, {communityFacts.foreignBornPercent}% of
@@ -645,10 +669,7 @@ function AboutPage() {
           <p>
             We’re a community built on shared values: celebrating our cultures,
             defending human rights, protecting privacy and free expression, and
-            working toward peace both near and far. From neighborhood
-            initiatives to global causes, we bring together the people, stories,
-            and movements that make San Diego a place where compassion meets
-            action.
+            working toward peace both near and far.
           </p>
           <p>
             We also shine a spotlight on local businesses that go beyond profit:

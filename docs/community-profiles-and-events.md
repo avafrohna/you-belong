@@ -421,3 +421,7 @@ Owner requested addition and publication. Reviewed the [official website](https:
 **Categories:** Businesses That Give Back (primary); United Neighborhoods.
 
 The shared organization record supplies its profile, directory/category entries, calendar filter, event-request dropdown, and sitemap entry. No events added in this organization-profile update.
+
+## December 21 addition: Coalición de Comunidades Indígenas de Oaxaca (COCIO)
+
+Ava approved this directory listing. [COCIO’s own profile](https://cocioguelaguetza.com/120-2/) describes an all-volunteer coalition in North County and its annual Guelaguetza festival. Listed in United Neighborhoods for its local cultural work and Global Impact for its support of hometown projects in Oaxaca. No event dates added.

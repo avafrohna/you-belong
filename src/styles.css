@@ -383,21 +383,6 @@ h2 em {
   height: 100%;
   object-fit: cover;
 }
-.collage-gathering { border-top-left-radius: 90px; }
-.collage-food { grid-column: 2; grid-row: 1 / 3; margin-top: 30px; border-bottom-right-radius: 70px; }
-.collage-food img { object-position: 34% center; }
-.collage-market { grid-column: 1; grid-row: 2; }
-.collage-caption {
-  position: absolute;
-  z-index: 1;
-  bottom: 14px;
-  left: 14px;
-  right: 12px;
-  color: white;
-  font-size: 10px;
-  font-weight: 550;
-  line-height: 1.5;
-}
 .collage-seal {
   position: absolute;
   z-index: 2;
@@ -413,19 +398,12 @@ h2 em {
   box-shadow: 0 4px 16px #183e3a1a;
 }
 .collage-seal em { font-family: var(--serif); font-style: normal; font-size: 19px; }
-.collage-credits { position: relative; }
-.collage-credits summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-.collage-credits > div { position: absolute; z-index: 4; right: 0; top: 24px; width: min(310px, 80vw); padding: 16px; border: 1px solid var(--line); border-radius: 5px; background: var(--paper); box-shadow: 0 8px 24px #183e3a18; line-height: 1.6; font-size: 11px; }
-.collage-credits p + p { margin-top: 10px; }
-.collage-credits a { text-decoration: underline; }
 @media (max-width: 1100px) {
   .collage-photos { grid-template-rows: 210px 155px; gap: 9px; }
   .collage-seal { padding: 10px 13px; }
 }
 @media (max-width: 600px) {
   .collage-photos { grid-template-rows: 205px 155px; }
-  .collage-gathering { border-top-left-radius: 65px; }
-  .collage-caption { font-size: 9px; left: 11px; }
 }
 .photo-frame {
   position: relative;
